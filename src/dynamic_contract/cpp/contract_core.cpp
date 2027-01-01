@@ -1142,7 +1142,7 @@ DC_API int dc_mc_simulate_ds06(
                 m = credit_limit;
             }
 
-            double err = std::abs(w - lam * m);
+            double err = std::max(std::abs(w - lam * m), std::abs(dI - lam * dD));
             if (err > max_err) max_err = err;
 
             // Principal (outside coalition) net cash flow identity:

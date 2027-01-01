@@ -7,7 +7,7 @@ name = "dynamic-contract-moral-hazard-engine"
 version = "1.0.0"
 description = "Continuous-Time Dynamic Contract Theory & Moral Hazard Engine: Native C++17 Free-Boundary HJB-VI Solvers, DeMarzo-Sannikov Security Design, SMM Structural Recovery, and PyTorch Physics-Informed Neural HJB."
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
 authors = [
     {name = "Nguyen Viet Truong Toan", email = "nvttlearncode@users.noreply.github.com"}
 ]
