@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+
+# Build artifacts & compiled binaries
+build/
+*.obj
+*.o
+*.exp
+*.lib
+*.pdb
+*.ilk
+src/dynamic_contract/*.dll
+src/dynamic_contract/*.so
+src/dynamic_contract/*.dylib
+
+# Heavy raw data (never commit)
+data/raw/
+*.parquet
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dynamic-contract-moral-hazard-engine"
+version = "1.0.0"
+description = "Continuous-Time Dynamic Contract Theory & Moral Hazard Engine: Native C++17 Free-Boundary HJB-VI Solvers, DeMarzo-Sannikov Security Design, SMM Structural Recovery, and PyTorch Physics-Informed Neural HJB."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Nguyen Viet Truong Toan", email = "nvttlearncode@users.noreply.github.com"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+ml = [
+    "torch>=2.1",
+]
+test = [
+    "pytest>=8.0",
+]
+report = [
+    "python-docx>=1.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra"
